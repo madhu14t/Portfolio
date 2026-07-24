@@ -423,7 +423,7 @@
     <li><a href="#certifications">Certifications</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a class="nav-cta" href="image/assets/Madhu_resume.pdf" target="_blank">Download CV</a>
+  <a class="nav-cta" href="image/assets/Madhu_Resume.pdf" target="_blank">Download CV</a>
   <div class="hamburger" onclick="toggleMenu()">
     <span></span><span></span><span></span>
   </div>
@@ -435,7 +435,7 @@
   <a href="#skills" onclick="toggleMenu()">Skills</a>
   <a href="#certifications" onclick="toggleMenu()">Certifications</a>
   <a href="#contact" onclick="toggleMenu()">Contact</a>
-  <a href="image/assets/Madhu_resume.pdf" target="_blank">Download CV</a>
+  <a href="image/assets/Madhu_Resume.pdf" target="_blank">Download CV</a>
 </div>
 
 <!-- HERO -->
@@ -504,7 +504,7 @@
   <div class="section-label">Who I Am</div>
   <div class="about-grid">
     <div class="about-img-wrap">
-      <img src="image/Madhu-pic2.jpg" alt="Madhu Sudhana">
+      <img src="image/Pass_Photo.png" alt="Madhu Sudhana">
     </div>
     <div class="about-text">
       <h3>AI Engineer building intelligent systems that scale.</h3>
@@ -626,6 +626,19 @@
       <div class="project-metric"><i class="ri-time-line"></i> End-to-end in ~5 min · Zero cloud TTS cost · RAGAS-evaluated Q&A</div>
       <div class="project-tech">
         <span>Groq LLaMA 3.3-70B</span><span>FAISS RAG</span><span>Chatterbox-TTS</span><span>AWS S3</span><span>FFmpeg</span><span>Streamlit</span><span>RAGAS</span><span>Python</span>
+      </div>
+    </div>
+
+     <div class="project-card voice-card featured">
+      <div class="project-header">
+        <div class="project-icon green"><i class="ri-mic-2-line"></i></div>
+        <span class="project-new-badge">✦ NEW</span>
+      </div>
+      <div class="project-title">AI-Powered Voice RAG</div>
+      <div class="project-desc">A production-grade voice AI assistant combining Retrieval-Augmented Generation with a full speech pipeline. Users upload PDFs, ask questions by voice, and receive spoken AI answers grounded in the document. Speech is transcribed via Groq-hosted Whisper (large-v3), semantically retrieved through a Qdrant vector database using SentenceTransformer embeddings, reasoned over by Groq's LLaMA 3.3-70B, and spoken back using a text-to-speech layer — all wrapped in a custom enterprise-grade Streamlit UI.</div>
+      <div class="project-metric"><i class="ri-mic-line"></i> Voice-in, Voice-out · Qdrant Semantic Search · Real-time Whisper STT</div>
+      <div class="project-tech">
+        <span>Groq LLaMA 3.3-70B</span><span>Whisper Large-v3</span><span>Qdrant</span><span>SentenceTransformers</span><span>PyMuPDF</span><span>pyttsx3</span><span>Streamlit</span><span>Python</span>
       </div>
     </div>
 
@@ -786,6 +799,12 @@
   <div class="section-title">Certifications</div>
   <p style="color:var(--muted);font-size:13px;margin-bottom:32px;"><i class="ri-cursor-line"></i> Hover a card and click to view the certificate</p>
   <div class="certs-grid">
+    <div class="cert-card" onclick="openCertModal('image/assets/AWS_AI.png', 'AWS Certified AI Practitioner - Amazon')">
+      <div class="cert-icon"><i class="ri-microsoft-line"></i></div>
+      <div class="cert-name">AWS Certified AI Practitioner</div>
+      <div class="cert-issuer">Amazon</div>
+      <div class="cert-hover-hint"><i class="ri-eye-line"></i> Click to view</div>
+    </div>
     <div class="cert-card" onclick="openCertModal('image/assets/DP-800_SQL_AI_Developer_Certification.pdf', 'SQL AI Developer Associate — Microsoft')">
       <div class="cert-icon"><i class="ri-microsoft-line"></i></div>
       <div class="cert-name">SQL AI Developer Associate</div>
